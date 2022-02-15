@@ -1,1 +1,1 @@
-https://github.com/q-uest/helm-charts/wiki/Helm-Charts
+(home)[https://github.com/q-uest/helm-charts/wiki/Helm-Charts]
