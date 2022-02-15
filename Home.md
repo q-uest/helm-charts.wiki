@@ -1,1 +1,1 @@
-Welcome to the helm-charts wiki!
+https://github.com/q-uest/helm-charts/wiki/Helm-Charts
